@@ -18,7 +18,7 @@ jobs:
       - name: Build site
         run: |
           mkdir build
-          cp -r ./* build/
+          for f in ./*; do [ "$f" = "./build" ] || cp -r "$f" build/; done
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
