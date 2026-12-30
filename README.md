@@ -1,21 +1,27 @@
 <div align="center">
 
 ![SiteWebPerso](assets/banner.svg)
+</div>
 
-# ✨ SiteWebPerso
+<div align="center">
 
-### Site vitrine moderne — e-business · e-commerce · e-macramé · signature SG@Art
+  # ✨ Site vitrine
+</div>
+
+**E-business · E-commerce · E-macramé**
+
+---
 
 [![Version](https://img.shields.io/badge/version-5.7.0-7c3aed?style=for-the-badge)](https://github.com/teremuhamblin/SiteWebPerso/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/SiteWebPerso/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/SiteWebPerso/actions/workflows/ci.yml)
-
----
 
 [![HTML5](https://img.shields.io/badge/HTML5-1572B6?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
 [![Licence](https://img.shields.io/badge/licence-MIT-1572B6?style=for-the-badge)](LICENSE)
 
 </div>
+
+---
 
 ## 📑 Sommaire
 
