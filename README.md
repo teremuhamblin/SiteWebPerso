@@ -1,11 +1,46 @@
-###### README.md >> markdown
-# SiteWebPerso
-- Version stable
-- Signature officielle : *SG@Art*  
-- Projet : Web
-- Type : *Site vitrine moderne* (**e‑business / e‑commerce / e‑macramé**)
+<div align="center">
 
-### Présentation
+![SiteWebPerso](assets/banner.svg)
+
+# ✨ SiteWebPerso
+
+### Site vitrine moderne — e-business · e-commerce · e-macramé · signature SG@Art
+
+[![Version](https://img.shields.io/badge/version-5.7.0-7c3aed?style=for-the-badge)](https://github.com/teremuhamblin/SiteWebPerso/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/SiteWebPerso/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/SiteWebPerso/actions/workflows/ci.yml)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](#)
+[![Licence](https://img.shields.io/badge/licence-MIT-green?style=for-the-badge)](LICENSE)
+
+</div>
+
+## 📑 Sommaire
+
+- [🌟 Présentation](#-présentation)
+- [🚀 Fonctionnalités](#-fonctionnalités)
+- [🔄 Vue d’ensemble](#-vue-densemble)
+- [📚 Documentation](#-documentation)
+
+## 🔄 Vue d’ensemble
+
+```mermaid
+flowchart LR
+    V[🌐 Visiteur] --> S[✨ Site vitrine]
+    S --> P[📄 Pages HTML]
+    S --> C[🎨 CSS responsive]
+    S --> GH[🚀 GitHub Pages]
+```
+
+## 📚 Documentation
+
+![Documentation](assets/docs.svg)
+
+- [Structure](docs/Structure.md) · [Feuille de route](docs/ROADMAP.md) · [Journal](docs/CHANGELOG.md)
+- [Déploiement](docs/DEPLOYMENT-Dashboard.md)
+
+![Déploiement](assets/deploy.svg)
+
+## 🌟 Présentation
 <p align="center">
 "SiteWebPerso" est un modèle de site web moderne, responsive et sécurisé, conçu pour
 servir de base à un projet personnel ou professionnel.  
@@ -21,7 +56,7 @@ Ce projet est pensé pour :
 
 ---
 
-### Fonctionnalités principales
+## 🚀 Fonctionnalités
 ```text
 - Design moderne, sombre, lisible et professionnel  
 - Structure HTML5 propre et validée  
